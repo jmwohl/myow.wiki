@@ -2,7 +2,7 @@
 
 ## Overview
 
-In this quick example we'll create a simple controller using [Wekinator](http://www.wekinator.org/), trained on orientation data from the Myo. We'll use the output to control an FM synth in [PureData](https://puredata.info/downloads/pd-extended)(PD).
+In this example we'll create a simple controller using [Wekinator](http://www.wekinator.org/), trained on orientation data from the Myo. We'll use the output to control an FM synth in [PureData](https://puredata.info/downloads/pd-extended)(PD).
 
 > Before starting, make sure you have your Myo set up and synced, and that the Myo Connect app is running.
 
