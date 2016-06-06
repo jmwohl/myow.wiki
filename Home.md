@@ -1,1 +1,1 @@
-Not much here... check out the [quick tutorial](https://github.com/jmwohl/myow/wiki/Home/).
+Not much here... check out the [quick tutorial](https://github.com/jmwohl/myow/wiki/Quick--Tutorial:-Myo----Wekinator----PD).
