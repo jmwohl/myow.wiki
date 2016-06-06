@@ -10,7 +10,7 @@ If you haven't already, install Wekinator and PD. Also download the PD patch we'
 
 [PureData FM Synthesis](http://www.wekinator.org/examples/#PureData_PD_audio-2)
 
-## Install myow
+### Install myow
 
 Install myow globally via npm:
 
