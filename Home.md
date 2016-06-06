@@ -1,1 +1,1 @@
-Welcome to the myow wiki!
+Not much here... check out the [quick tutorial](https://github.com/jmwohl/myow/wiki/Home/).
